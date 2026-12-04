@@ -9,6 +9,8 @@
 ## Table of Contents
 
 
+* [CMake](#cmake)
+
 * [Swift](#swift)
 
 * [Rust](#rust)
@@ -46,8 +48,6 @@
 * [Scala](#scala)
 
 * [PostScript](#postscript)
-
-* [CMake](#cmake)
 
 * [Go](#go)
 
@@ -108,6 +108,25 @@
 * [Clojure](#clojure)
 
 
+
+## CMake
+  
+- [i2Nav-WHU/i2Nav-Robot](https://github.com/i2Nav-WHU/i2Nav-Robot) - A Large-Scale Indoor-Outdoor Robot Dataset for Multi-Sensor Fusion Navigation and Mapping
+  
+- [mint-lab/3dv_tutorial](https://github.com/mint-lab/3dv_tutorial) - An Invitation to 3D Vision: A Tutorial for Everyone
+  
+- [XiaoJake/clion_carto_ws](https://github.com/XiaoJake/clion_carto_ws) - 用CLion+Cmake同时管理cartographer和cartographer_ros，实现对carto的编译、debug单步调试
+  
+- [microsoft/vcpkg](https://github.com/microsoft/vcpkg) - C++ Library Manager for Windows, Linux, and MacOS
+  
+- [TurtleZhong/AVP-SLAM-SIM](https://github.com/TurtleZhong/AVP-SLAM-SIM) - A basic implementation(not official code) of AVP-SLAM(IROS 2020) in simulation. https://arxiv.org/abs/2007.01813
+  
+- [ttroy50/cmake-examples](https://github.com/ttroy50/cmake-examples) - Useful CMake Examples
+  
+- [larics/cartographer_superbuild](https://github.com/larics/cartographer_superbuild) - 
+  
+- [peter-moran/jetson_csi_cam](https://github.com/peter-moran/jetson_csi_cam) - A ROS package making it simple to use CSI cameras on the Nvidia Jetson TK1, TX1, or TX2 with ROS.
+  
 
 ## Swift
   
@@ -2338,23 +2357,6 @@
 - [AprilRobotics/apriltag-imgs](https://github.com/AprilRobotics/apriltag-imgs) - Pre-generated AprilTag images
   
 - [kenjihiranabe/The-Art-of-Linear-Algebra](https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra) - Graphic notes on Gilbert Strang&#39;s &#34;Linear Algebra for Everyone&#34;
-  
-
-## CMake
-  
-- [mint-lab/3dv_tutorial](https://github.com/mint-lab/3dv_tutorial) - An Invitation to 3D Vision: A Tutorial for Everyone
-  
-- [XiaoJake/clion_carto_ws](https://github.com/XiaoJake/clion_carto_ws) - 用CLion+Cmake同时管理cartographer和cartographer_ros，实现对carto的编译、debug单步调试
-  
-- [microsoft/vcpkg](https://github.com/microsoft/vcpkg) - C++ Library Manager for Windows, Linux, and MacOS
-  
-- [TurtleZhong/AVP-SLAM-SIM](https://github.com/TurtleZhong/AVP-SLAM-SIM) - A basic implementation(not official code) of AVP-SLAM(IROS 2020) in simulation. https://arxiv.org/abs/2007.01813
-  
-- [ttroy50/cmake-examples](https://github.com/ttroy50/cmake-examples) - Useful CMake Examples
-  
-- [larics/cartographer_superbuild](https://github.com/larics/cartographer_superbuild) - 
-  
-- [peter-moran/jetson_csi_cam](https://github.com/peter-moran/jetson_csi_cam) - A ROS package making it simple to use CSI cameras on the Nvidia Jetson TK1, TX1, or TX2 with ROS.
   
 
 ## Go
