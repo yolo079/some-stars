@@ -9,6 +9,8 @@
 ## Table of Contents
 
 
+* [C](#c)
+
 * [CMake](#cmake)
 
 * [Swift](#swift)
@@ -22,8 +24,6 @@
 * [Python](#python)
 
 * [TypeScript](#typescript)
-
-* [C](#c)
 
 * [Other](#other)
 
@@ -108,6 +108,99 @@
 * [Clojure](#clojure)
 
 
+
+## C
+  
+- [MisaZhu/ewokos](https://github.com/MisaZhu/ewokos) - A microkernel os for edge computing and AI, well ported on many platforms
+  
+- [jnz/INSLIB](https://github.com/jnz/INSLIB) - Open Source Inertial Navigation Library
+  
+- [winfsp/sshfs-win](https://github.com/winfsp/sshfs-win) - SSHFS For Windows
+  
+- [debauchee/barrier](https://github.com/debauchee/barrier) - Open-source KVM software
+  
+- [zsh-users/zsh](https://github.com/zsh-users/zsh) - Mirror of the Z shell source code repository.
+  
+- [RamonUnch/AltSnap](https://github.com/RamonUnch/AltSnap) - Maintained continuation of Stefan Sundin&#39;s AltDrag
+  
+- [AIBluefisher/DAGSfM](https://github.com/AIBluefisher/DAGSfM) - Distributed and Graph-based Structure from Motion. This project includes the official implementation of our Pattern Recognition 2020 paper: Graph-Based Parallel Large Scale Structure from Motion.
+  
+- [InfiniteSenseLab/InfiniteSenseSDK](https://github.com/InfiniteSenseLab/InfiniteSenseSDK) - 
+  
+- [libfuse/libfuse](https://github.com/libfuse/libfuse) - The reference implementation of the Linux FUSE (Filesystem in Userspace) interface
+  
+- [libgit2/libgit2](https://github.com/libgit2/libgit2) - A cross-platform, linkable library implementation of Git that you can use in your application.
+  
+- [osrf/ovc](https://github.com/osrf/ovc) - the Open Vision Computer
+  
+- [AutonomyLab/ardrone_autonomy](https://github.com/AutonomyLab/ardrone_autonomy) - ROS driver for Parrot AR-Drone 1.0 and 2.0 quadrocopters
+  
+- [tum-vision/ardrone_autonomy](https://github.com/tum-vision/ardrone_autonomy) - This is a slightly modified version of the official ardrone_autonomy package, which You can find here: https://github.com/AutonomyLab/ardrone_autonomy
+  
+- [meta/zstd](https://github.com/meta/zstd) - Zstandard - Fast real-time compression algorithm
+  
+- [ETH-PBL/NanoSLAM](https://github.com/ETH-PBL/NanoSLAM) - NanoSLAM: Enabling Fully Onboard SLAM for Tiny Robots
+  
+- [ETH-PBL/Matrix_ToF_Drones](https://github.com/ETH-PBL/Matrix_ToF_Drones) - Indoor Navigation System based on Multi-Pixel Time-of-Flight Imaging for Nano-Drone Applications
+  
+- [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
+  
+- [kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm) - A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.
+  
+- [asmvik/yabai](https://github.com/asmvik/yabai) - A tiling window manager for macOS based on binary space partitioning
+  
+- [morrownr/8814au](https://github.com/morrownr/8814au) - Linux Driver for USB WiFi Adapters that are based on the RTL8814AU Chipset
+  
+- [tuuzhang/lens-undistortion-with-automatic-method](https://github.com/tuuzhang/lens-undistortion-with-automatic-method) - Lens Distortion Correction Using Two-Parameter Models, polynomial and division models.This method aimed at correct the len&#39;s radial distortion without camera calibration.The source code and articles was download from IPOL.
+  
+- [fengbingchun/OpenCV_Test](https://github.com/fengbingchun/OpenCV_Test) - fbc_cv is an open source image process library.
+  
+- [axel-download-accelerator/axel](https://github.com/axel-download-accelerator/axel) - Lightweight CLI download accelerator
+  
+- [wszqkzqk/deepin-wine-ubuntu](https://github.com/wszqkzqk/deepin-wine-ubuntu) - Deepin Wine for Ubuntu/Debian
+  
+- [iliasam/OpenTOFLidar](https://github.com/iliasam/OpenTOFLidar) - Open Source TOF Lidar
+  
+- [AndreaCensi/csm](https://github.com/AndreaCensi/csm) - The C(canonical) Scan Matcher
+  
+- [tmux/tmux](https://github.com/tmux/tmux) - tmux source code
+  
+- [icholy/ttygif](https://github.com/icholy/ttygif) - Convert terminal recordings to animated gifs
+  
+- [mpv-player/mpv](https://github.com/mpv-player/mpv) - 🎥 Command line media player
+  
+- [netblue30/firejail](https://github.com/netblue30/firejail) - Linux namespaces and seccomp-bpf sandbox
+  
+- [peng-zhihui/Dummy-Robot](https://github.com/peng-zhihui/Dummy-Robot) - 我的超迷你机械臂机器人项目。
+  
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device
+  
+- [albfan/miraclecast](https://github.com/albfan/miraclecast) - Connect external monitors to your system via Wifi-Display specification also known as Miracast
+  
+- [DrTimothyAldenDavis/SuiteSparse](https://github.com/DrTimothyAldenDavis/SuiteSparse) - The official SuiteSparse library: a suite of sparse matrix algorithms authored or co-authored by Tim Davis, Texas A&amp;M University.
+  
+- [gjasny/v4l-utils](https://github.com/gjasny/v4l-utils) - 
+  
+- [aircrack-ng/rtl8814au](https://github.com/aircrack-ng/rtl8814au) - Realtek rtl8814au driver
+  
+- [ZBar/ZBar](https://github.com/ZBar/ZBar) - Clone of the mercurial repository http://zbar.hg.sourceforge.net:8000/hgroot/zbar/zbar
+  
+- [Kitware/CMake](https://github.com/Kitware/CMake) - Mirror of CMake upstream repository
+  
+- [google/sanitizers](https://github.com/google/sanitizers) - AddressSanitizer, ThreadSanitizer, MemorySanitizer
+  
+- [haad/proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy.  Supported auth-types: &#34;user/pass&#34; for SOCKS4/5, &#34;basic&#34; for HTTP.
+  
+- [raspberrypi/tools](https://github.com/raspberrypi/tools) - 
+  
+- [AprilRobotics/apriltag](https://github.com/AprilRobotics/apriltag) - AprilTag is a visual fiducial system popular for robotics research.
+  
+- [openssl/openssl](https://github.com/openssl/openssl) - General purpose TLS and crypto library
+  
+- [waveshareteam/WM8960-Audio-HAT](https://github.com/waveshareteam/WM8960-Audio-HAT) - The drivers of [WM8960 Audio HAT] for Raspberry Pi
+  
+- [nazar-pc/RTL8814AU](https://github.com/nazar-pc/RTL8814AU) - Realtek RTL8814AU USB Wi-Fi driver
+  
 
 ## CMake
   
@@ -237,8 +330,6 @@
 - [BurhanMuhyiddin/DRT-VIO-INIT-Structureless-VI-BA](https://github.com/BurhanMuhyiddin/DRT-VIO-INIT-Structureless-VI-BA) - Impelementation of &#39;Improving Monocular Visual-Inertial Initialization with Structureless Visual-Inertial Bundle Adjustment.&#39;
   
 - [eduardo-llanos/DRT-VIO-INIT](https://github.com/eduardo-llanos/DRT-VIO-INIT) - 
-  
-- [HumpbackLab/tidesense](https://github.com/HumpbackLab/tidesense) - Lightweight, open-source (hardware and software) stereo VIO
   
 - [facebookresearch/projectaria_tools](https://github.com/facebookresearch/projectaria_tools) - projectaria_tools is an C++/Python open-source toolkit to interact with Project Aria data. 
   
@@ -1174,6 +1265,8 @@
   
 - [vision4robotics/SCT](https://github.com/vision4robotics/SCT) - This is the official code for the paper &#34;Tracker Meets Night: A Transformer Enhancer for UAV Tracking&#34;.
   
+- [HumpbackLab/tidesense](https://github.com/HumpbackLab/tidesense) - Lightweight, open-source (hardware and software) stereo VIO
+  
 - [facebookresearch/egolifter](https://github.com/facebookresearch/egolifter) - This is the official repository for &#34;EgoLifter Open-world 3D Segmentation for Egocentric Perception, ECCV 2024&#34; 
   
 - [alexmgee/Fisheye-to-Cubemap](https://github.com/alexmgee/Fisheye-to-Cubemap) - Direct fisheye → pinhole cubemap conversion for SfM and 3DGS pipelines. Preserves per-pixel ray direction and solid angle.
@@ -1704,97 +1797,6 @@
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
   
 - [vercel/serve](https://github.com/vercel/serve) - Static file serving and directory listing
-  
-
-## C
-  
-- [jnz/INSLIB](https://github.com/jnz/INSLIB) - Open Source Inertial Navigation Library
-  
-- [winfsp/sshfs-win](https://github.com/winfsp/sshfs-win) - SSHFS For Windows
-  
-- [debauchee/barrier](https://github.com/debauchee/barrier) - Open-source KVM software
-  
-- [zsh-users/zsh](https://github.com/zsh-users/zsh) - Mirror of the Z shell source code repository.
-  
-- [RamonUnch/AltSnap](https://github.com/RamonUnch/AltSnap) - Maintained continuation of Stefan Sundin&#39;s AltDrag
-  
-- [AIBluefisher/DAGSfM](https://github.com/AIBluefisher/DAGSfM) - Distributed and Graph-based Structure from Motion. This project includes the official implementation of our Pattern Recognition 2020 paper: Graph-Based Parallel Large Scale Structure from Motion.
-  
-- [InfiniteSenseLab/InfiniteSenseSDK](https://github.com/InfiniteSenseLab/InfiniteSenseSDK) - 
-  
-- [libfuse/libfuse](https://github.com/libfuse/libfuse) - The reference implementation of the Linux FUSE (Filesystem in Userspace) interface
-  
-- [libgit2/libgit2](https://github.com/libgit2/libgit2) - A cross-platform, linkable library implementation of Git that you can use in your application.
-  
-- [osrf/ovc](https://github.com/osrf/ovc) - the Open Vision Computer
-  
-- [AutonomyLab/ardrone_autonomy](https://github.com/AutonomyLab/ardrone_autonomy) - ROS driver for Parrot AR-Drone 1.0 and 2.0 quadrocopters
-  
-- [tum-vision/ardrone_autonomy](https://github.com/tum-vision/ardrone_autonomy) - This is a slightly modified version of the official ardrone_autonomy package, which You can find here: https://github.com/AutonomyLab/ardrone_autonomy
-  
-- [meta/zstd](https://github.com/meta/zstd) - Zstandard - Fast real-time compression algorithm
-  
-- [ETH-PBL/NanoSLAM](https://github.com/ETH-PBL/NanoSLAM) - NanoSLAM: Enabling Fully Onboard SLAM for Tiny Robots
-  
-- [ETH-PBL/Matrix_ToF_Drones](https://github.com/ETH-PBL/Matrix_ToF_Drones) - Indoor Navigation System based on Multi-Pixel Time-of-Flight Imaging for Nano-Drone Applications
-  
-- [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
-  
-- [kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm) - A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.
-  
-- [asmvik/yabai](https://github.com/asmvik/yabai) - A tiling window manager for macOS based on binary space partitioning
-  
-- [morrownr/8814au](https://github.com/morrownr/8814au) - Linux Driver for USB WiFi Adapters that are based on the RTL8814AU Chipset
-  
-- [tuuzhang/lens-undistortion-with-automatic-method](https://github.com/tuuzhang/lens-undistortion-with-automatic-method) - Lens Distortion Correction Using Two-Parameter Models, polynomial and division models.This method aimed at correct the len&#39;s radial distortion without camera calibration.The source code and articles was download from IPOL.
-  
-- [fengbingchun/OpenCV_Test](https://github.com/fengbingchun/OpenCV_Test) - fbc_cv is an open source image process library.
-  
-- [axel-download-accelerator/axel](https://github.com/axel-download-accelerator/axel) - Lightweight CLI download accelerator
-  
-- [wszqkzqk/deepin-wine-ubuntu](https://github.com/wszqkzqk/deepin-wine-ubuntu) - Deepin Wine for Ubuntu/Debian
-  
-- [iliasam/OpenTOFLidar](https://github.com/iliasam/OpenTOFLidar) - Open Source TOF Lidar
-  
-- [AndreaCensi/csm](https://github.com/AndreaCensi/csm) - The C(canonical) Scan Matcher
-  
-- [tmux/tmux](https://github.com/tmux/tmux) - tmux source code
-  
-- [icholy/ttygif](https://github.com/icholy/ttygif) - Convert terminal recordings to animated gifs
-  
-- [mpv-player/mpv](https://github.com/mpv-player/mpv) - 🎥 Command line media player
-  
-- [netblue30/firejail](https://github.com/netblue30/firejail) - Linux namespaces and seccomp-bpf sandbox
-  
-- [peng-zhihui/Dummy-Robot](https://github.com/peng-zhihui/Dummy-Robot) - 我的超迷你机械臂机器人项目。
-  
-- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device
-  
-- [albfan/miraclecast](https://github.com/albfan/miraclecast) - Connect external monitors to your system via Wifi-Display specification also known as Miracast
-  
-- [DrTimothyAldenDavis/SuiteSparse](https://github.com/DrTimothyAldenDavis/SuiteSparse) - The official SuiteSparse library: a suite of sparse matrix algorithms authored or co-authored by Tim Davis, Texas A&amp;M University.
-  
-- [gjasny/v4l-utils](https://github.com/gjasny/v4l-utils) - 
-  
-- [aircrack-ng/rtl8814au](https://github.com/aircrack-ng/rtl8814au) - Realtek rtl8814au driver
-  
-- [ZBar/ZBar](https://github.com/ZBar/ZBar) - Clone of the mercurial repository http://zbar.hg.sourceforge.net:8000/hgroot/zbar/zbar
-  
-- [Kitware/CMake](https://github.com/Kitware/CMake) - Mirror of CMake upstream repository
-  
-- [google/sanitizers](https://github.com/google/sanitizers) - AddressSanitizer, ThreadSanitizer, MemorySanitizer
-  
-- [haad/proxychains](https://github.com/haad/proxychains) - proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or any other SOCKS4, SOCKS5 or HTTP(S) proxy.  Supported auth-types: &#34;user/pass&#34; for SOCKS4/5, &#34;basic&#34; for HTTP.
-  
-- [raspberrypi/tools](https://github.com/raspberrypi/tools) - 
-  
-- [AprilRobotics/apriltag](https://github.com/AprilRobotics/apriltag) - AprilTag is a visual fiducial system popular for robotics research.
-  
-- [openssl/openssl](https://github.com/openssl/openssl) - General purpose TLS and crypto library
-  
-- [waveshareteam/WM8960-Audio-HAT](https://github.com/waveshareteam/WM8960-Audio-HAT) - The drivers of [WM8960 Audio HAT] for Raspberry Pi
-  
-- [nazar-pc/RTL8814AU](https://github.com/nazar-pc/RTL8814AU) - Realtek RTL8814AU USB Wi-Fi driver
   
 
 ## Other
