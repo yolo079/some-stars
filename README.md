@@ -119,7 +119,7 @@
   
 - [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) - A Tiny biped duck robot 🦆
   
-- [openai/codex](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) - Coding agent that runs in your terminal
   
 - [graykode/abtop](https://github.com/graykode/abtop) - Like htop, but for AI coding agents. Monitor Claude    Code &amp; Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.
   
@@ -205,8 +205,6 @@
 - [3b1b/manim](https://github.com/3b1b/manim) - Animation engine for explanatory math videos
   
 - [vision4robotics/SCT](https://github.com/vision4robotics/SCT) - This is the official code for the paper &#34;Tracker Meets Night: A Transformer Enhancer for UAV Tracking&#34;.
-  
-- [HumpbackLab/tidesense](https://github.com/HumpbackLab/tidesense) - Lightweight, open-source (hardware and software) stereo VIO
   
 - [facebookresearch/egolifter](https://github.com/facebookresearch/egolifter) - This is the official repository for &#34;EgoLifter Open-world 3D Segmentation for Egocentric Perception, ECCV 2024&#34; 
   
@@ -795,6 +793,8 @@
 - [BurhanMuhyiddin/DRT-VIO-INIT-Structureless-VI-BA](https://github.com/BurhanMuhyiddin/DRT-VIO-INIT-Structureless-VI-BA) - Impelementation of &#39;Improving Monocular Visual-Inertial Initialization with Structureless Visual-Inertial Bundle Adjustment.&#39;
   
 - [eduardo-llanos/DRT-VIO-INIT](https://github.com/eduardo-llanos/DRT-VIO-INIT) - 
+  
+- [HumpbackLab/tidesense](https://github.com/HumpbackLab/tidesense) - Lightweight, open-source (hardware and software) stereo VIO
   
 - [facebookresearch/projectaria_tools](https://github.com/facebookresearch/projectaria_tools) - projectaria_tools is an C++/Python open-source toolkit to interact with Project Aria data. 
   
@@ -1746,7 +1746,7 @@
   
 - [Eugeny/tabby](https://github.com/Eugeny/tabby) - A terminal for a more modern age
   
-- [freemocap/freemocap](https://github.com/freemocap/freemocap) - Free Motion Capture for Everyone 💀✨
+- [freemocap/freemocap](https://github.com/freemocap/freemocap) - 💀✨ Free Motion Capture for Everyone 
   
 - [Wxh16144/backup-cli](https://github.com/Wxh16144/backup-cli) - 一键备份你的生产力工具配置
   
