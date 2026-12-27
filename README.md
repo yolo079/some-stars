@@ -37,8 +37,6 @@
 
 * [Lua](#lua)
 
-* [TeX](#tex)
-
 * [Groovy](#groovy)
 
 * [Vala](#vala)
@@ -62,6 +60,8 @@
 * [Dockerfile](#dockerfile)
 
 * [CSS](#css)
+
+* [TeX](#tex)
 
 * [Zig](#zig)
 
@@ -2044,6 +2044,8 @@
   
 - [sophiamyang/finger-frame-effect-ai](https://github.com/sophiamyang/finger-frame-effect-ai) - 
   
+- [xiaofan4122/Elevator_LIO_Page](https://github.com/xiaofan4122/Elevator_LIO_Page) - Elevator-LIO public Page
+  
 - [ailyProject/aily-blockly-libraries](https://github.com/ailyProject/aily-blockly-libraries) - aily blockly library registry
   
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
@@ -2313,17 +2315,6 @@
 - [jxai/lean-conky-config](https://github.com/jxai/lean-conky-config) - Lean Conky config that just works
   
 
-## TeX
-  
-- [xiaofan4122/Elevator_LIO_Page](https://github.com/xiaofan4122/Elevator_LIO_Page) - Elevator-LIO public Page
-  
-- [SLAM-Handbook-contributors/slam-handbook-public-release](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release) - Release repo for our SLAM Handbook
-  
-- [jlblancoc/tutorial-se3-manifold](https://github.com/jlblancoc/tutorial-se3-manifold) - LaTeX sources of the technical report &#34;A tutorial on SE(3) transformation parameterizations and on-manifold optimization&#34;
-  
-- [gaoxiang12/state-estimation-exercises](https://github.com/gaoxiang12/state-estimation-exercises) - The exercises in Barfoot&#39;s book: state estimation for robotics
-  
-
 ## Groovy
   
 - [EdoFro/Freeplane_MarkdownHelper](https://github.com/EdoFro/Freeplane_MarkdownHelper) - Markdown HelperAddOn for Freeplane is a tool to create markdown documents in a Freeplane mindmapping way. The general idea of this AddOn is to insert special nodes in your map that help to translate the information in a mindmap into a Markdown document. You obtain a good looking document retaining the flexibility that offers Freeplane and mindmapping. You can easy reorder and insert new ideas as usual.
@@ -2492,6 +2483,15 @@
 - [adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro) - Monospaced font family for user interface and coding environments
   
 - [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) - Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more
+  
+
+## TeX
+  
+- [SLAM-Handbook-contributors/slam-handbook-public-release](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release) - Release repo for our SLAM Handbook
+  
+- [jlblancoc/tutorial-se3-manifold](https://github.com/jlblancoc/tutorial-se3-manifold) - LaTeX sources of the technical report &#34;A tutorial on SE(3) transformation parameterizations and on-manifold optimization&#34;
+  
+- [gaoxiang12/state-estimation-exercises](https://github.com/gaoxiang12/state-estimation-exercises) - The exercises in Barfoot&#39;s book: state estimation for robotics
   
 
 ## Zig
